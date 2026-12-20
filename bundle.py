@@ -35,12 +35,13 @@ def build():
         render(demo, public_snapshot(source))
     files = [Path(name) for name in ("README.md", ".gitignore", "run.py", "bundle.py", "verify.py",
                                       "site.mjs", "vercel.json", ".vercelignore",
-                                      "Relay-demo.mp4", "demo/index.html", "demo/attacks.csv", "demo/walkthrough.md")]
+                                      "Relay-demo.mp4", "demo/index.html", "demo/overview.png",
+                                      "demo/attacks.csv", "demo/walkthrough.md")]
     for pattern in ["relay/*.py", "tests/*.py", "knowledge/*.json", "ui/*.css", "ui/*.html", "ui/*.js", "ui/*.txt"]:
         files.extend(sorted(Path(".").glob(pattern)))
     with ZipFile("Relay-ContextCon.zip", "w", ZIP_DEFLATED) as z:
         for path in files:
-            if path.suffix != ".mp4":
+            if path.suffix not in (".mp4", ".png"):
                 text = path.read_text(encoding="utf-8")
                 if re.search(r"mko[_]tkn_\w+", text) or (path.parent == demo and REMOTE_ID.search(text)):
                     raise ValueError(f"Unredacted credentials or identifiers in {path}")

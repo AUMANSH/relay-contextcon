@@ -2,7 +2,9 @@
 
 [ContextCon Challenge 03](https://www.hackerearth.com/lp/challenges/contextcon#challenge-3) asks whether agents can connect weak observations before an account takeover. Relay runs four deterministic detection agents on the same synthetic event stream, then compares their decisions with and without shared signals.
 
-[Open the interactive demo](demo/index.html) · [Watch the 98-second demo](Relay-demo.mp4) · [Read five decision traces](demo/walkthrough.md) · [Inspect each attack](demo/attacks.csv)
+[Open the live website](https://relay-contextcon.vercel.app/) · [Try the simulator](https://relay-contextcon.vercel.app/#simulator) · [Watch the 98-second demo](https://relay-contextcon.vercel.app/Relay-demo.mp4) · [Read five decision traces](demo/walkthrough.md) · [Inspect each attack](demo/attacks.csv)
+
+[![Relay dashboard with 24 early detections and 14 false positives](demo/overview.png)](https://relay-contextcon.vercel.app/)
 
 Download the repository or unzip the submission and open `demo/index.html` in a browser. The snapshot has no external dependencies. It contains the measured Meko results with consistent local aliases in place of private resource IDs. The demo video uses screen captures from the same run with synthetic narration and captions.
 
