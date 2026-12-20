@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+live/
+results/
+preview/
+*.zip
+.vercel/
+dist/
+node_modules/

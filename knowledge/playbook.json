@@ -1,0 +1,17 @@
+{
+  "id": "ATO-4",
+  "window_minutes": 30,
+  "step_up": 54,
+  "block": 82,
+  "cross_channel": 8,
+  "pattern_match": 12,
+  "max_per_kind": 2,
+  "points": {
+    "DENIED": 24,
+    "REGION": 22,
+    "DEVICE": 18,
+    "RESET": 24,
+    "PROBE": 16,
+    "PAYEE": 38
+  }
+}

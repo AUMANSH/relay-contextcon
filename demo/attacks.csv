@@ -1,0 +1,91 @@
+case,scenario,account,boundary,mode,outcome,first_alert,steps_early
+ATO-001,Recovery diversion,AC-5584,EV-0010,shared,Early,EV-0005,3
+ATO-001,Recovery diversion,AC-5584,EV-0010,isolated,At takeover,EV-0010,0
+ATO-001,Recovery diversion,AC-5584,EV-0010,no_patterns,Early,EV-0007,2
+ATO-002,Travel and reset,AC-3002,EV-1218,shared,Early,EV-1204,2
+ATO-002,Travel and reset,AC-3002,EV-1218,isolated,Missed,,
+ATO-002,Travel and reset,AC-3002,EV-1218,no_patterns,Early,EV-1204,2
+ATO-003,Device switch,AC-9227,EV-1305,shared,Early,EV-1290,1
+ATO-003,Device switch,AC-9227,EV-1305,isolated,At takeover,EV-1305,0
+ATO-003,Device switch,AC-9227,EV-1305,no_patterns,Early,EV-1290,1
+ATO-004,Repeated denials,AC-8867,EV-0318,shared,Early,EV-0304,3
+ATO-004,Repeated denials,AC-8867,EV-0318,isolated,Early,EV-0304,3
+ATO-004,Repeated denials,AC-8867,EV-0318,no_patterns,Early,EV-0306,2
+ATO-005,Payee probe,AC-4000,EV-1324,shared,Early,EV-1320,1
+ATO-005,Payee probe,AC-4000,EV-1324,isolated,At takeover,EV-1324,0
+ATO-005,Payee probe,AC-4000,EV-1324,no_patterns,Early,EV-1320,1
+ATO-006,Recovery retry,AC-8552,EV-1184,shared,Early,EV-1157,3
+ATO-006,Recovery retry,AC-8552,EV-1184,isolated,Early,EV-1157,3
+ATO-006,Recovery retry,AC-8552,EV-1184,no_patterns,Early,EV-1165,2
+ATO-007,Quiet session,AC-5876,EV-0410,shared,At takeover,EV-0410,0
+ATO-007,Quiet session,AC-5876,EV-0410,isolated,At takeover,EV-0410,0
+ATO-007,Quiet session,AC-5876,EV-0410,no_patterns,At takeover,EV-0410,0
+ATO-008,Remote recovery,AC-2206,EV-1297,shared,Early,EV-1267,3
+ATO-008,Remote recovery,AC-2206,EV-1297,isolated,At takeover,EV-1297,0
+ATO-008,Remote recovery,AC-2206,EV-1297,no_patterns,Early,EV-1279,2
+ATO-009,Login drift,AC-8982,EV-0633,shared,Early,EV-0628,1
+ATO-009,Login drift,AC-8982,EV-0633,isolated,Missed,,
+ATO-009,Login drift,AC-8982,EV-0633,no_patterns,Early,EV-0628,1
+ATO-010,Slow handoff,AC-7623,EV-0613,shared,Missed,,
+ATO-010,Slow handoff,AC-7623,EV-0613,isolated,Missed,,
+ATO-010,Slow handoff,AC-7623,EV-0613,no_patterns,Missed,,
+ATO-011,Recovery diversion,AC-9485,EV-1206,shared,Early,EV-1175,3
+ATO-011,Recovery diversion,AC-9485,EV-1206,isolated,At takeover,EV-1206,0
+ATO-011,Recovery diversion,AC-9485,EV-1206,no_patterns,Early,EV-1186,2
+ATO-012,Travel and reset,AC-9200,EV-1594,shared,Early,EV-1571,2
+ATO-012,Travel and reset,AC-9200,EV-1594,isolated,Missed,,
+ATO-012,Travel and reset,AC-9200,EV-1594,no_patterns,Early,EV-1571,2
+ATO-013,Device switch,AC-4313,EV-0895,shared,Early,EV-0884,1
+ATO-013,Device switch,AC-4313,EV-0895,isolated,At takeover,EV-0895,0
+ATO-013,Device switch,AC-4313,EV-0895,no_patterns,Early,EV-0884,1
+ATO-014,Repeated denials,AC-8387,EV-1664,shared,Early,EV-1652,3
+ATO-014,Repeated denials,AC-8387,EV-1664,isolated,Early,EV-1652,3
+ATO-014,Repeated denials,AC-8387,EV-1664,no_patterns,Early,EV-1654,2
+ATO-015,Payee probe,AC-2808,EV-1252,shared,Early,EV-1241,1
+ATO-015,Payee probe,AC-2808,EV-1252,isolated,At takeover,EV-1252,0
+ATO-015,Payee probe,AC-2808,EV-1252,no_patterns,Early,EV-1241,1
+ATO-016,Recovery retry,AC-1362,EV-0219,shared,Early,EV-0209,3
+ATO-016,Recovery retry,AC-1362,EV-0219,isolated,Early,EV-0209,3
+ATO-016,Recovery retry,AC-1362,EV-0219,no_patterns,Early,EV-0211,2
+ATO-017,Quiet session,AC-5179,EV-1142,shared,At takeover,EV-1142,0
+ATO-017,Quiet session,AC-5179,EV-1142,isolated,At takeover,EV-1142,0
+ATO-017,Quiet session,AC-5179,EV-1142,no_patterns,At takeover,EV-1142,0
+ATO-018,Remote recovery,AC-7743,EV-0812,shared,Early,EV-0774,3
+ATO-018,Remote recovery,AC-7743,EV-0812,isolated,At takeover,EV-0812,0
+ATO-018,Remote recovery,AC-7743,EV-0812,no_patterns,Early,EV-0785,2
+ATO-019,Login drift,AC-1416,EV-1270,shared,Early,EV-1261,1
+ATO-019,Login drift,AC-1416,EV-1270,isolated,Missed,,
+ATO-019,Login drift,AC-1416,EV-1270,no_patterns,Early,EV-1261,1
+ATO-020,Slow handoff,AC-7809,EV-1107,shared,Missed,,
+ATO-020,Slow handoff,AC-7809,EV-1107,isolated,Missed,,
+ATO-020,Slow handoff,AC-7809,EV-1107,no_patterns,Missed,,
+ATO-021,Recovery diversion,AC-6770,EV-0517,shared,Early,EV-0491,3
+ATO-021,Recovery diversion,AC-6770,EV-0517,isolated,At takeover,EV-0517,0
+ATO-021,Recovery diversion,AC-6770,EV-0517,no_patterns,Early,EV-0498,2
+ATO-022,Travel and reset,AC-7919,EV-1355,shared,Early,EV-1339,2
+ATO-022,Travel and reset,AC-7919,EV-1355,isolated,Missed,,
+ATO-022,Travel and reset,AC-7919,EV-1355,no_patterns,Early,EV-1339,2
+ATO-023,Device switch,AC-9162,EV-0667,shared,Early,EV-0657,1
+ATO-023,Device switch,AC-9162,EV-0667,isolated,At takeover,EV-0667,0
+ATO-023,Device switch,AC-9162,EV-0667,no_patterns,Early,EV-0657,1
+ATO-024,Repeated denials,AC-8102,EV-1380,shared,Early,EV-1353,3
+ATO-024,Repeated denials,AC-8102,EV-1380,isolated,Early,EV-1353,3
+ATO-024,Repeated denials,AC-8102,EV-1380,no_patterns,Early,EV-1365,2
+ATO-025,Payee probe,AC-3954,EV-1387,shared,Early,EV-1381,1
+ATO-025,Payee probe,AC-3954,EV-1387,isolated,At takeover,EV-1387,0
+ATO-025,Payee probe,AC-3954,EV-1387,no_patterns,Early,EV-1381,1
+ATO-026,Recovery retry,AC-1917,EV-0843,shared,Early,EV-0803,3
+ATO-026,Recovery retry,AC-1917,EV-0843,isolated,Early,EV-0803,3
+ATO-026,Recovery retry,AC-1917,EV-0843,no_patterns,Early,EV-0816,2
+ATO-027,Quiet session,AC-5342,EV-0205,shared,At takeover,EV-0205,0
+ATO-027,Quiet session,AC-5342,EV-0205,isolated,At takeover,EV-0205,0
+ATO-027,Quiet session,AC-5342,EV-0205,no_patterns,At takeover,EV-0205,0
+ATO-028,Remote recovery,AC-4317,EV-0128,shared,Early,EV-0113,3
+ATO-028,Remote recovery,AC-4317,EV-0128,isolated,At takeover,EV-0128,0
+ATO-028,Remote recovery,AC-4317,EV-0128,no_patterns,Early,EV-0124,2
+ATO-029,Login drift,AC-2487,EV-0245,shared,Early,EV-0236,1
+ATO-029,Login drift,AC-2487,EV-0245,isolated,Missed,,
+ATO-029,Login drift,AC-2487,EV-0245,no_patterns,Early,EV-0236,1
+ATO-030,Slow handoff,AC-8606,EV-0795,shared,Missed,,
+ATO-030,Slow handoff,AC-8606,EV-0795,isolated,Missed,,
+ATO-030,Slow handoff,AC-8606,EV-0795,no_patterns,Missed,,

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "IR-412",
+    "confirmed": "2026-08-21",
+    "title": "Credential replay",
+    "sequence": ["DENIED", "DEVICE"],
+    "summary": "Rejected sign-ins preceded enrollment of an unfamiliar handset."
+  },
+  {
+    "id": "IR-479",
+    "confirmed": "2026-09-09",
+    "title": "Recovery diversion",
+    "sequence": ["REGION", "RESET"],
+    "summary": "An atypical location was followed by a password recovery without identity checks."
+  },
+  {
+    "id": "IR-501",
+    "confirmed": "2026-09-23",
+    "title": "Remote enrollment",
+    "sequence": ["RESET", "DEVICE"],
+    "summary": "An unverified support request was followed by registration of a fresh browser."
+  },
+  {
+    "id": "IR-543",
+    "confirmed": "2026-10-10",
+    "title": "Repeated lockout",
+    "sequence": ["DENIED", "DENIED"],
+    "summary": "Two distinct bursts of unsuccessful authentication preceded account loss."
+  },
+  {
+    "id": "IR-574",
+    "confirmed": "2026-11-01",
+    "title": "Recovery retries",
+    "sequence": ["RESET", "RESET"],
+    "summary": "Repeated unverified recovery requests bypassed the original owner's account controls."
+  },
+  {
+    "id": "IR-602",
+    "confirmed": "2026-12-02",
+    "title": "Test payment",
+    "sequence": ["DEVICE", "PROBE", "RESET"],
+    "summary": "A new endpoint sent a tiny charge before an unverified recovery request."
+  }
+]

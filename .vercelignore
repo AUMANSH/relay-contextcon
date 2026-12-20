@@ -1,0 +1,10 @@
+live/
+results/
+preview/
+.env*
+*.zip
+__pycache__/
+**/__pycache__/
+*.pyc
+dist/
+.venv/
