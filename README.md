@@ -1,5 +1,7 @@
 # Relay · Remember the Attacker
 
+**ContextCon contributors** · [@AUMANSH](https://github.com/AUMANSH) and [Komal Kumari (@komalkumari88-kk)](https://github.com/komalkumari88-kk)
+
 [ContextCon Challenge 03](https://www.hackerearth.com/lp/challenges/contextcon#challenge-3) asks whether agents can connect weak observations before an account takeover. Relay runs four deterministic detection agents on the same synthetic event stream, then compares their decisions with and without shared signals.
 
 [Open the live website](https://relay-contextcon.vercel.app/) · [Try the simulator](https://relay-contextcon.vercel.app/#simulator) · [Watch the 98-second demo](https://relay-contextcon.vercel.app/Relay-demo.mp4) · [Read five decision traces](demo/walkthrough.md) · [Inspect each attack](demo/attacks.csv)
