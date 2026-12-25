@@ -1,5 +1,8 @@
 # Relay · Remember the Attacker
 
+
+> Every signal matters. Every attack leaves a trace.
+
 **ContextCon contributors** · [@AUMANSH](https://github.com/AUMANSH) and [Komal Kumari (@komalkumari88-kk)](https://github.com/komalkumari88-kk)
 
 [ContextCon Challenge 03](https://www.hackerearth.com/lp/challenges/contextcon#challenge-3) asks whether agents can connect weak observations before an account takeover. Relay runs four deterministic detection agents on the same synthetic event stream, then compares their decisions with and without shared signals.
@@ -24,6 +27,20 @@ python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
 Open [localhost](http://127.0.0.1:8000/). The Vercel configuration runs the same build and serves only `dist/`. To replace the benchmark after a private run, rebuild the anonymized snapshot with `python bundle.py` first. Keep the private reports, credentials and Vercel configuration directory out of Git.
+
+## Why Relay?
+
+Account takeover is rarely a single suspicious event. Attackers often leave small signals across different systems before completing an attack.
+
+Relay connects these signals through Meko's collective memory, enabling four independent detection agents to make informed decisions.
+
+### Key capabilities
+
+- **Cross-channel intelligence:** Correlates login, device, support and payment activity across a shared 30-minute window.
+- **Historical pattern recognition:** Retrieves confirmed attack patterns using semantic and keyword-based search.
+- **Explainable decisions:** Provides an auditable evidence trail for every allow, step-up and block decision.
+- **Privacy-conscious memory:** Stores only risk signals and confirmed attack patterns as memories.
+- **Interactive simulation:** Allows reviewers to explore how different event sequences influence fraud detection.
 
 ## The result
 
